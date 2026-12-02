@@ -20,7 +20,7 @@
 
 ## <img src="profile/assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A home is kept for you on the internet, and a house in it is already open: [marketathlete.github.io](https://marketathlete.github.io/).** The home lives on a site called GitHub, at the address `MarketAthlete`. You told Christopher the house could go live straight away and be found by search, so it is live, and it can be found.
+1. <img src="profile/assets/icons/gift.svg" width="16" height="16" alt=""> **A home is kept for you on the internet, and a house in it is already open: [marketathlete.github.io](https://marketathlete.github.io/).** The home lives on a site called GitHub, at the address `MarketAthlete`. The house is live, and it can be found by search. Say the word and either changes.
 2. <img src="profile/assets/icons/hand-heart.svg" width="16" height="16" alt=""> **You owe nothing, and you have nothing to look after.** Christopher keeps the whole home for you until you want the keys. If you never want them, it is kept all the same.
 3. <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> **Nothing is said in your name without you.** Every line about you is copied from your own public pages, with where and when it was read. Anything you'd word differently, or want gone, changes: say so in any words.
 4. <img src="profile/assets/icons/footprints.svg" width="16" height="16" alt=""> **Stepping inside takes about ten minutes, if you ever want to:** ask Christopher for the invitation, open the email from GitHub, make an account with a password only you type, tick two boxes that keep your email address private, set up two-factor sign-in when GitHub asks, and join.
@@ -80,9 +80,9 @@ drawn in chalk is the way in, and every page carries the plan small, with "You a
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | the film room | your own video thumbnails, each listed with the page it came from |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | the coach's corner | opens with your own "I believe in you", and names the Liquidity Lab and your partners by their own pages |
 | <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> | the table | where to sit with you today: your streams |
-| <img src="profile/assets/icons/book-open.svg" width="16" height="16" alt=""> | your story | **kept for you.** How you came to trading, to coaching and to training is yours to tell, so nothing is written there |
+| <img src="profile/assets/icons/book-open.svg" width="16" height="16" alt=""> | the story | **kept for you.** How you came to trading, to coaching and to training is yours to tell, so nothing is written there |
 | <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> | the spare room | **kept for you.** Its door stands open, and nothing is in it |
-| <img src="profile/assets/icons/map.svg" width="16" height="16" alt=""> | where to find you | your own three addresses: YouTube, X and Instagram |
+| <img src="profile/assets/icons/map.svg" width="16" height="16" alt=""> | the letterbox | your own three addresses: YouTube, X and Instagram |
 | <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | the pantry | where a wrong address lands. "You are never lost in this house." |
 
 The colour of the house is vermilion, which answers the red bars already in your mark. Your own cyan is kept small, as
@@ -95,7 +95,7 @@ Said plainly, because it matters before anything else does.
 
 | | What | Who can see it | Can a search engine list it? |
 |---|---|---|---|
-| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | Your site, [marketathlete.github.io](https://marketathlete.github.io/) | anyone | **Yes, as you said it could.** One line turns that off again: `indexable` in the site folder's `src/data/site.ts` |
+| <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | Your site, [marketathlete.github.io](https://marketathlete.github.io/) | anyone | **Yes.** One line turns that off again: `indexable` in the site folder's `src/data/site.ts` |
 | <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | This home's front page, [github.com/MarketAthlete](https://github.com/MarketAthlete) | anyone | **Yes.** It is an ordinary GitHub page |
 | <img src="profile/assets/icons/file-text.svg" width="16" height="16" alt=""> | The six public folders, including the site's own | anyone | **Yes.** That includes every word the site shows: it is written in the site folder's `src/data/`, where anyone can read it |
 | <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> | The five private folders: reading room, procedures, proposals, legal, and the changelog's workshop | Christopher today; you, once you hold a key; and whoever you add | **No.** Anyone else sees a "404" page |
@@ -203,7 +203,7 @@ own copy.
 The house is built and open. What else gets built, if anything, is yours to say. A few things are here for the
 curious, and only for the curious:
 
-- <img src="profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **The places kept for you** (your story, the spare room, and a place on the training floor for what you train) each hold one line saying what would go there. They fill only with your own words, whenever you give them, or never.
+- <img src="profile/assets/icons/door-open.svg" width="16" height="16" alt=""> **The places kept for you** (the story, the spare room, and a place on the training floor for what you train) each hold one line saying what would go there. They fill only with your own words, whenever you give them, or never.
 - <img src="profile/assets/icons/square-kanban.svg" width="16" height="16" alt=""> **A task board in Linear** exists: [linear.app/marketathlete](https://linear.app/marketathlete). Nothing on it waits for you, and connecting a helper to it is a later step.
 - <img src="profile/assets/icons/book-marked.svg" width="16" height="16" alt=""> **Two plain pages on the words of web3** sit in [the reading room](https://github.com/MarketAthlete/reading-room). They say what the words mean. They explain; they don't advise.
 - <img src="profile/assets/icons/compass.svg" width="16" height="16" alt=""> **A tour of what other homes built this way hold:** [*What a home can hold*](https://github.com/drasticstatic/my-template/blob/main/walkthroughs/WHAT-A-HOME-CAN-HOLD.md).
