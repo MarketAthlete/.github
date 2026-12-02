@@ -79,7 +79,7 @@ drawn in chalk is the way in, and every page carries the plan small, with "You a
 | <img src="profile/assets/icons/presentation.svg" width="16" height="16" alt=""> | the desk | the sessions, your streams by year, the words you trade by (each with where you said it), and the figures you have published (each with its date, and a risk note beside it) |
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | the film room | your own video thumbnails, each listed with the page it came from |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | the coach's corner | opens with your own "I believe in you", and names the Liquidity Lab and your partners by their own pages |
-| <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> | the table | where to sit with you today: your streams |
+| <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> | the table | where to sit with you: your own channel, the SushiBox (the Asia session with TraderMade), and the Lab |
 | <img src="profile/assets/icons/book-open.svg" width="16" height="16" alt=""> | the story | **kept for you.** How you came to trading, to coaching and to training is yours to tell. Until then the room shows only dates from your own pages, your photograph and your mark |
 | <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> | the spare room | **kept for you.** Its door stands open, and nothing is in it |
 | <img src="profile/assets/icons/map.svg" width="16" height="16" alt=""> | the letterbox | your own three addresses: YouTube, X and Instagram |
@@ -88,6 +88,10 @@ drawn in chalk is the way in, and every page carries the plan small, with "You a
 The colour of the house is vermilion, which answers the red bars already in your mark. Your own cyan is kept small, as
 the pilot light. A stove knob in the bar, the heat dial, turns the house down to the pilot light alone or up to the
 flame. Two schemes are named for two sessions of the trading day: Asia, by night, and New York, by morning.
+
+On a first visit, a board at the door says "Come in" and asks for the light and the heat. A thin strip stays at the
+foot of every screen, so a few things are never far away: the welcome, the pantry for anyone who is lost, what
+changed, a map of the whole home, and the site's files.
 
 ## <img src="profile/assets/icons/eye.svg" width="24" height="24" alt=""> What the world can see, and what it can't
 
@@ -107,12 +111,13 @@ Said plainly, because it matters before anything else does.
   nothing is promised.
 - A plain risk note sits beside anything about trading, and beside every figure. What you trade by is named, and
   pointed to where you teach it. It is never written up.
-- Nothing came from a direct message, from a stream, or from inside a Discord server. Nothing is said about your life
-  away from those pages.
+- Nothing came from a direct message or from inside a Discord server, and nothing said aloud on a stream is
+  repeated. Nothing is said about your life away from those pages. One line rests on your public streams and not on a
+  written page: that you host the Asia session with TraderMade. Say the word and it changes.
 - Your partners are linked to pages they publish themselves, and none of their figures is repeated.
-- The site's Support window lists only the ways you already offer: watch a session, subscribe, follow, and the links
-  you publish under your own streams, said plainly to be your referral links. The site takes no payment and holds
-  nothing.
+- The site's Support window lists only the ways you already offer: watch a session, subscribe, follow. It carries no
+  referral links and no codes, yours or anyone's. Your own pages do that, and the site stays a portfolio, not a shop.
+  It takes no payment and holds nothing.
 - No request leaves the site's own address. Your device is asked to remember two things, the scheme and the heat, and
   the footer says so.
 - A picture of yours is shown only as a web-size copy fetched from your own page, listed with that page and the date.
