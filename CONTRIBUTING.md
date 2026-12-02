@@ -6,12 +6,22 @@ This is the default contributing guide for every repository under `MarketAthlete
 
 ## Before you contribute
 
-This home is kept for a person, and it holds nothing of that person's yet. Please:
+This home was set up for Erkan as a gift, by a friend in Erkan's community, who looks after it until Erkan wants the
+keys. Erkan publishes as Market Athlete. Erkan decides what stays. Please:
 
-- Never write about Erkan's life, work, beliefs or plans in an issue, pull request or commit, and never guess at what
-  this home is for. Those words arrive by Erkan's own choice, or not at all.
-- Never put anyone's personal details, private messages, or family, health, legal or money matters into git here, by
-  rule.
+- **Only Erkan's own published words.** Anything said about Erkan quotes Erkan's own public pages (the YouTube channel,
+  X, Instagram), in Erkan's wording, with the page and the date it was read. Nothing rounded up, nothing guessed,
+  nothing promised.
+- **A figure or a trading claim never stands alone.** A plain risk note sits beside it.
+- **What Erkan trades by is named, never written up.** Point to where Erkan teaches it.
+- **Nothing private.** No direct messages, nothing from a stream, nothing from inside a Discord server, and nobody's
+  personal, family, health, legal or money matters. No email address or phone number. Link to Erkan's own pages
+  instead.
+- **Erkan by name, and no pronoun.** Write "Erkan", in the third person: no pronoun has been stated. "Market Athlete"
+  (two words) is the name Erkan publishes under; `MarketAthlete` is only this organisation's address.
+- **A place that waits for Erkan's own words is kept, and says so.** Never fill one in.
+- **A picture of Erkan's** comes only from Erkan's own pages, at web size, with a row in that repository's
+  `PROVENANCE.md`. All rights stay Erkan's.
 - Never put a password, a sign-in code or a key anywhere. Nobody here will ask for one.
 - When you're unsure whether wording is right, open an issue and ask first. Erkan decides what is said in Erkan's name.
 
@@ -28,7 +38,7 @@ This home is kept for a person, and it holds nothing of that person's yet. Pleas
 Every commit subject starts with **one gitmoji in its colon form**, then a type, an optional scope, and the subject:
 
 ```text
-:sparkles: feat(room): the welcome deck is linked from the front page
+:sparkles: feat(profile): the three words, quoted from the banner
 :bug: fix(sop): SOP-IT-002 points at the right team
 :memo: docs(readme): the reading room explained in plain words
 ```

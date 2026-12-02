@@ -4,15 +4,17 @@
 
 If you find a security problem in any repository under `MarketAthlete` (an exposed key, a page that shows something it
 should not, a way into a private room), please **do not open a public issue**. Instead, use GitHub's private
-vulnerability reporting on the repository (**Security** tab → **Report a vulnerability**), or tell Christopher
-(`@drasticstatic`), who keeps these pages.
+vulnerability reporting on the repository (**Security** tab → **Report a vulnerability**), or tell `@drasticstatic`,
+who looks after these pages for Erkan.
 
 ## What we will never ask for
 
-Nobody from this home or the lab will ever ask for a password, a sign-in code, a recovery code, a bank login, a wallet's
-seed phrase or a key. If someone does, in this home's name or the lab's, the answer is no; please report it the same way.
+Nobody from this home will ever ask for a password, a sign-in code, a recovery code, the login to a trading or prop
+firm account, a bank login, a wallet's seed phrase or a key. If someone does, in Erkan's name, in Market Athlete's or
+in this home's, the answer is no; please report it the same way.
 
 ## What these repositories never hold
 
-No payments, no personal details, no private messages, no keys or wallets. Public rooms carry only pages an owner
-listed, after a tripwire that reads every file (SOP-OPS-003).
+No payments, no trading accounts, no personal details, no private messages, no keys or wallets. Nothing here holds
+anyone's money, sells anything or mints anything. Public rooms carry only pages an owner listed, after a tripwire
+that reads every file (SOP-OPS-003).
