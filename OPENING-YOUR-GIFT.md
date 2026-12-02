@@ -79,7 +79,7 @@ drawn in chalk is the way in, and every page carries the plan small, with "You a
 | <img src="profile/assets/icons/presentation.svg" width="16" height="16" alt=""> | the desk | the sessions, your streams by year, the words you trade by (each with where you said it), and the figures you have published (each with its date, and a risk note beside it) |
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | the film room | your own video thumbnails, each listed with the page it came from |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | the coach's corner | opens with your own "I believe in you", and names the Liquidity Lab and your partners by their own pages |
-| <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> | the table | where to sit with you: your own channel, the SushiBox (the Asia session with TraderMade), and the Lab |
+| <img src="profile/assets/icons/message-square.svg" width="16" height="16" alt=""> | the table | where to sit with you: your own channel, the Sushi Box (the Asia session with TraderMade), and the Lab |
 | <img src="profile/assets/icons/book-open.svg" width="16" height="16" alt=""> | the story | **kept for you.** How you came to trading, to coaching and to training is yours to tell. Until then the room shows only dates from your own pages, your photograph and your mark |
 | <img src="profile/assets/icons/circle-dashed.svg" width="16" height="16" alt=""> | the spare room | **kept for you.** Its door stands open, and nothing is in it |
 | <img src="profile/assets/icons/map.svg" width="16" height="16" alt=""> | the letterbox | your own three addresses: YouTube, X and Instagram |
