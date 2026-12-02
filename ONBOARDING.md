@@ -12,7 +12,7 @@ given, what to expect, and the first ten minutes, in plain words. Five minutes, 
 
 - **Erkan** publishes as **Market Athlete**: a futures trader who streams live, a trading coach, and someone who
   trains. This home is Erkan's, with an owner's seat kept ready. What is said here in Erkan's name is Erkan's alone to
-  decide, and every line about Erkan so far is quoted from Erkan's own public pages, with its source.
+  decide, and every quotation of Erkan so far is from Erkan's own public pages, with its source.
 - **Christopher W** (`@drasticstatic`), with his helpers **Alfred** (Claude Code) and **Littlebird**, set this home up
   as a gift and keeps these pages. He manages the whole organisation for Erkan until Erkan wants the keys, and after
   that he stays as the second owner: a spare key, so the place never depends on one person. He is the one to message

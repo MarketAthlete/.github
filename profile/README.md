@@ -12,7 +12,7 @@
 > [!NOTE]
 > **A gift from a friend.** A friend in Erkan's community set this home up for Erkan as a gift, and looks after it
 > until Erkan wants the keys. Erkan decides what stays, what changes and what goes. Nothing here speaks for Erkan:
-> every line about Erkan below is quoted from Erkan's own public pages, with where and when it was read.
+> every quotation below is from Erkan's own public pages, with where and when it was read.
 
 ## <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/user-round.svg" width="24" height="24" alt=""> Who Erkan is
 
@@ -35,7 +35,7 @@ through discipline and growth."
 | <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/presentation.svg" width="16" height="16" alt=""> | [YouTube @marketathlete](https://www.youtube.com/@marketathlete) | "Live Trading - New York Session (MNQ) NASDAQ" <sub>(the title of Erkan's 2026 streams, read 2026-12-02)</sub>. "This stream isn't just about trading—it's about education, community, and growth." <sub>(the description under them, read 2026-12-02)</sub> |
 | <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/message-square.svg" width="16" height="16" alt=""> | [X @market_athlete](https://x.com/market_athlete) | "Trading Coach for the Liquidity Lab" and "Streamer @ TraderMade" <sub>(bio, read 2026-12-02)</sub> |
 | <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/eye.svg" width="16" height="16" alt=""> | [Instagram @market.athlete](https://www.instagram.com/market.athlete/) | "Trading coach for the Liquidity Lab", "Streamer links in bio" and "Precision. Patience. Execution." <sub>(bio, read 2026-12-02)</sub> |
-| <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/history.svg" width="16" height="16" alt=""> | When | "All trades called out live in the discord and on stream 7 days a week!" <sub>([X, 2026-10-08](https://x.com/market_athlete/status/2108253516624167388), read 2026-12-02)</sub>. Erkan's channel is the place to check what is live today |
+| <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/history.svg" width="16" height="16" alt=""> | When | "All trades called out live in the discord and on stream 7 days a week!" <sub>([X, 2026-10-08](https://x.com/market_athlete/status/2108253516624167388), read 2026-12-02)</sub>. Erkan's channel shows what is live |
 
 ## <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/users.svg" width="24" height="24" alt=""> Coaching, and the people beside Erkan
 
