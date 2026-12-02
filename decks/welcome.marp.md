@@ -3,8 +3,8 @@ marp: true
 theme: default
 paginate: true
 size: 16:9
-title: Welcome to MarketAthlete
-description: A place being kept. A short first walk through this home on GitHub, in seven stops, for the day it is wanted.
+title: Welcome to Erkan's home on GitHub
+description: A home on GitHub for Erkan, who publishes as Market Athlete, set up as a gift and looked after until Erkan wants the keys. A short first walk through it, in seven stops, for the day it is wanted.
 style: |
   /* Tone: the organisation's four shades from my-template/proposals-template/TONES.md (bare hex, no #). The ground is
      the walkthrough deck's slate for every family; the family shows in the left rule, the stops, the headings' rule and
@@ -41,35 +41,49 @@ style: |
 ---
 
 <!--
-  MarketAthlete's welcome, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the vermilion
-  family (d63c1a, 4f170b, a32e14, feece7), then read once and reworded for a home that is empty on purpose. Public
-  (MarketAthlete/.github/decks). The gift itself is on its own slides, decks/opening-your-gift.marp.md; nothing here
-  asks anything of anyone. Render: my-template/decks-template/README.md.
+  The welcome for Erkan's home, filled from my-template/decks-template/welcome.marp.md (2026-11-01 redesign) in the
+  vermilion family (d63c1a, 4f170b, a32e14, feece7), then read once and reworded for this home on 2026-12-02: the house
+  is live, the home is looked after until Erkan wants the keys, two-factor sign-in is already required, and an email
+  address is kept private. Public (MarketAthlete/.github/decks). The gift itself is on its own slides,
+  decks/opening-your-gift.marp.md; nothing here asks anything of anyone. Render: my-template/decks-template/README.md.
 -->
 
 <!-- _class: lead -->
 <!-- _paginate: false -->
 
-<span class="kicker">WELCOME · MarketAthlete</span>
+<span class="kicker">WELCOME · MARKET ATHLETE</span>
 
-# Welcome to MarketAthlete
+# Welcome to Erkan's home
 
-## A place being kept: seven short stops, for the day they are wanted
+## A home on GitHub, looked after as a gift: seven short stops, for the day they are wanted
 
-<span class="small">A gift, and a foundation. This home waits, with nothing asked of anyone. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
+<span class="small">A gift. The house in it is open at marketathlete.github.io, and all of it is looked after for Erkan until Erkan wants the keys. Nothing is asked of anyone. Every slide points at a real page; the deck only shows the order to open them in. Nothing here asks you to type a command.</span>
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 
 ---
 
-# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> A place being kept
+# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> A home, looked after
 
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg> **A gift, with a name on the door.** MarketAthlete is a home on GitHub kept for Erkan: a foundation, and nothing more yet.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> **Empty on purpose.** No page here speaks for Erkan. What this place is for gets decided in a conversation, not on a slide.
-- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg> **An owner's seat, and a spare key.** Christopher is the second owner, so the place never depends on one person.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg> **A gift, with a name on the door.** This is a home on GitHub for Erkan, who publishes as Market Athlete: a futures trader who streams live, a trading coach, and someone who trains.
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></svg> **A house in it, already open.** [marketathlete.github.io](https://marketathlete.github.io/): a floor plan drawn in chalk, and rooms that say Erkan's own words back, each with its source. A room that waits for Erkan's own words says "Kept for Erkan."
+- <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg> **Looked after until Erkan wants the keys.** Christopher manages the whole organisation for Erkan, and stays afterwards as a second owner: a spare key, so the place never depends on one person.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> **Nothing to do today.** Asking for anything is still one message to Christopher. The stops below are for whenever the day comes, if it does.
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
+
+---
+
+# <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" /> <path d="M20 3v4" /> <path d="M22 5h-4" /> <path d="M4 17v2" /> <path d="M5 18H3" /></svg> What is here now
+
+| | What | How it stands |
+|---|---|---|
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></svg> | **The house:** [marketathlete.github.io](https://marketathlete.github.io/) | live, and open to search. Every line about Erkan is quoted from Erkan's own public pages, with its page and the date it was read |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> | **The shelves** | a front door, a page that describes Erkan's mark and colours, a reading room, the procedures, and an empty place for paperwork |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10" /> <path d="M10 20c5.5-2.5.8-6.4 3-10" /> <path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z" /> <path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z" /></svg> | **One page on the proposals shelf,** MKA-P-001, *The house* | an account of what was built and why, and of what is kept for Erkan. It asks nothing |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /> <path d="M12 7v5l4 2" /></svg> | **The changelog** | every change that goes live in this home, in plain words |
+
+<span class="small">Eleven repositories in all: six public, five private. **OPENING-YOUR-GIFT.md** in this home's `.github` says what each one holds.</span>
 
 ---
 
@@ -79,7 +93,7 @@ style: |
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8V4H8" /> <rect width="16" height="12" x="4" y="8" rx="2" /> <path d="M2 14h2" /> <path d="M20 14h2" /> <path d="M15 13v2" /> <path d="M9 13v2" /></svg> **Your helper** (Claude, ChatGPT, Grok, Littlebird, any of them), which reads the pages you hand it, never more than you can.
 - <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="3" /> <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" /> <circle cx="18" cy="5" r="3" /></svg> Every slide points at a real page. The deck shows the **order**; the pages hold the detail.
 
-> Read it once top to bottom. After that, jump to the stop you need. Everything written for MarketAthlete wears these four shades of vermilion for now, so you can tell whose page it is before you read a word.
+> Read it once top to bottom. After that, jump to the stop you need. Everything written for this home wears these four shades of vermilion, so you can tell whose page it is before you read a word.
 
 <div class="rail"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span></div>
 
@@ -103,14 +117,14 @@ style: |
 
 | | Step | You should see |
 |---|---|---|
-| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></svg> | Open the invitation email from GitHub and make an account with **your own** email; **you type your own password** | a box asking for a username |
-| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" /> <path d="M14 13.12c0 2.38 0 6.38-1 8.88" /> <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" /> <path d="M2 12a10 10 0 0 1 18-6" /> <path d="M2 16h.01" /> <path d="M21.8 16c.2-2 .131-5.354 0-6" /> <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" /> <path d="M8.65 22c.21-.66.45-1.32.57-2" /> <path d="M9 6.8a6 6 0 0 1 9 5.2v2" /></svg> | Choose a login of your own, **not** `MarketAthlete`: that name is on the organisation's door | your empty dashboard |
-| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg> | Go back to the invitation (the email, or the bell icon) and click **Join** | MarketAthlete under your profile's Organizations |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></svg> | Ask Christopher for the invitation. Open the email from GitHub and make an account with **your own** email; **you type your own password** | a box asking for a username |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4" /> <path d="M14 13.12c0 2.38 0 6.38-1 8.88" /> <path d="M17.29 21.02c.12-.6.43-2.3.5-3.02" /> <path d="M2 12a10 10 0 0 1 18-6" /> <path d="M2 16h.01" /> <path d="M21.8 16c.2-2 .131-5.354 0-6" /> <path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2" /> <path d="M8.65 22c.21-.66.45-1.32.57-2" /> <path d="M9 6.8a6 6 0 0 1 9 5.2v2" /></svg> | Choose a login of your own, **not** `MarketAthlete`: that is the organisation's address | your empty dashboard |
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /> <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg> | Go back to the invitation (the email, or the bell icon), set up two-factor sign-in when GitHub asks, and click **Join** | this home under your profile's Organizations |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> | Open the reading room while signed in | the room's front page, and nothing that needs you |
 
 > <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></svg> Nobody needs your password or a sign-in code: not Christopher, not a friend, not a helper. GitHub keeps people's logins and organisation names in one pool, so the login is yours to pick. You still own the place.
 
-<span class="small">Two-factor sign-in comes another day. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"**: [the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from.</span>
+<span class="small">Before changing anything, tick the two boxes under **Settings**, **Emails** that keep your email address private. This home already requires two-factor sign-in, so GitHub has you set it up before **Join**: a second step when you sign in, with recovery codes only you keep. The full procedure is **SOP-COM-001 "New to GitHub: your first hour"**: [the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from.</span>
 
 ---
 
@@ -136,7 +150,7 @@ style: |
 4. <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /> <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" /> <path d="M12 17h.01" /></svg> **Asks**: none. *"Not now"* is a complete answer, and so is silence.
 5. <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /> <path d="m21 21-4.34-4.34" /></svg> **Sources, and what could not be confirmed**: folded away, never hidden.
 
-Each proposal is a page in **markdown**, for your eyes and your helper's. A **PDF** arrives beside it once it is on GitHub. Start with **000 Start here** in [https://github.com/MarketAthlete/proposals](https://github.com/MarketAthlete/proposals).
+Each proposal is a page in **markdown**, for your eyes and your helper's. A **PDF** arrives beside it once it is on GitHub. Start with **000 Start here** in [https://github.com/MarketAthlete/proposals](https://github.com/MarketAthlete/proposals). One page is there now: **MKA-P-001**, *The house*, an account of what was built.
 
 ---
 
@@ -209,6 +223,7 @@ Each proposal is a page in **markdown**, for your eyes and your helper's. A **PD
 
 | You are… | Open |
 |---|---|
+| <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" /></svg> Erkan, any day | the house: [marketathlete.github.io](https://marketathlete.github.io/). Then **OPENING-YOUR-GIFT.md** at [https://github.com/MarketAthlete/.github](https://github.com/MarketAthlete/.github) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <line x1="19" x2="19" y1="8" y2="14" /> <line x1="22" x2="16" y1="11" y2="11" /></svg> brand new to GitHub | **OPENING-YOUR-GIFT.md** at [https://github.com/MarketAthlete/.github](https://github.com/MarketAthlete/.github), then **SOP-COM-001** ([the universal copy](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md), in the public template it comes from) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5" /> <path d="M20 21a8 8 0 0 0-16 0" /></svg> a member with an account | **000 Start here** in [https://github.com/MarketAthlete/proposals](https://github.com/MarketAthlete/proposals) |
 | <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14" /> <path d="M2 20h3" /> <path d="M13 20h9" /> <path d="M10 12v.01" /> <path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.561Z" /></svg> looking for what to read | the reading room: [https://github.com/MarketAthlete/reading-room](https://github.com/MarketAthlete/reading-room) |
