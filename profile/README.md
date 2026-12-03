@@ -92,7 +92,7 @@ keeps all of it until Erkan wants the keys, and an invitation comes whenever Erk
 
 ## <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/building-2.svg" width="24" height="24" alt=""> Repositories
 
-Eleven in all: six public, five private.
+Twelve in all: six public, six private.
 
 | Repository | What it holds |
 | --- | --- |
@@ -104,7 +104,9 @@ Eleven in all: six public, five private.
 | [changelog-astro-public](https://github.com/MarketAthlete/changelog-astro-public) | the changelog's built pages, served at [marketathlete.github.io/changelog-astro-public](https://marketathlete.github.io/changelog-astro-public/) (copied in by a machine, never edited by hand) |
 
 Private, for the owners: `reading-room`, `ops-standard-operating-procedures`, `proposals`, `legal`, and
-`changelog-astro`, where the changelog's entries are written. Their names are public; their contents are not.
+`changelog-astro`, where the changelog's entries are written. Private, for members: `.github-private`, the page
+members see here when they are signed in, and a welcome for each member's AI helper. Their names are public; their
+contents are not.
 
 ## <img src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/icons/shield-check.svg" width="24" height="24" alt=""> Community health
 

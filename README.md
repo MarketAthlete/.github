@@ -37,7 +37,7 @@
 | <img src="assets/icons/shield-check.svg" width="16" height="16" alt=""> | [`SECURITY.md`](SECURITY.md) | how to report a security problem |
 | <img src="assets/icons/tags.svg" width="16" height="16" alt=""> | [`TRADEMARKS.md`](TRADEMARKS.md), [`LICENSE`](LICENSE), [`LICENSE-CONTENT`](LICENSE-CONTENT) | code is MIT; written content is CC BY-SA 4.0; Market Athlete, the name and the mark, is Erkan's |
 
-<img src="assets/icons/flame.svg" width="16" height="16" alt=""> **The house** is in its own repository, [`marketathlete.github.io`](https://github.com/MarketAthlete/marketathlete.github.io), and is served at [marketathlete.github.io](https://marketathlete.github.io/). This home has eleven repositories in all; the organisation page lists them.
+<img src="assets/icons/flame.svg" width="16" height="16" alt=""> **The house** is in its own repository, [`marketathlete.github.io`](https://github.com/MarketAthlete/marketathlete.github.io), and is served at [marketathlete.github.io](https://marketathlete.github.io/). This home has twelve repositories in all; the organisation page lists them.
 
 No picture of Erkan's is in this repository. The banners are drawn by a script, in the house's vermilion; none is
 Erkan's mark.
