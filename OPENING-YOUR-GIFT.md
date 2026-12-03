@@ -115,9 +115,9 @@ Said plainly, because it matters before anything else does.
   repeated. Nothing is said about your life away from those pages. One line rests on your public streams and not on a
   written page: that you host the Asia session with TraderMade. Say the word and it changes.
 - Your partners are linked to pages they publish themselves, and none of their figures is repeated.
-- The site's Support window lists only the ways you already offer: watch a session, subscribe, follow. It carries no
-  referral links and no codes, yours or anyone's. Your own pages do that, and the site stays a portfolio, not a shop.
-  It takes no payment and holds nothing.
+- The site's Support window lists only the ways you already offer: watch a session, subscribe, follow, and, last, the
+  three links you publish under your own streams, said plainly to be your referral links. They are not the point of
+  the site, which is a portfolio first. It takes no payment and holds nothing.
 - No request leaves the site's own address. Your device is asked to remember two things, the scheme and the heat, and
   the footer says so.
 - A picture of yours is shown only as a web-size copy fetched from your own page, listed with that page and the date.
