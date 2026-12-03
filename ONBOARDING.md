@@ -49,7 +49,7 @@ An invitation lapses after a week. A lapsed one is simply sent again: one messag
 
 ## What is private, what is public
 
-Eleven repositories: six public, five private.
+Twelve repositories: six public, six private.
 
 | Public (anyone) | Private (owners, and the readers they name) |
 |---|---|
@@ -58,7 +58,7 @@ Eleven repositories: six public, five private.
 | `brand-assets`: Erkan's mark and colours, described from Erkan's own pages, and who may use what | `ops-standard-operating-procedures`: every procedure |
 | `reading-room-public`: the [visitors' front page](https://marketathlete.github.io/reading-room-public/) | `legal`: a place for paperwork, for the owner and counsel only |
 | `ops-standard-operating-procedures-public`: the procedures listed for visitors | `changelog-astro`: where each change that goes live is written down |
-| `changelog-astro-public`: [the changelog](https://marketathlete.github.io/changelog-astro-public/), as built pages | |
+| `changelog-astro-public`: [the changelog](https://marketathlete.github.io/changelog-astro-public/), as built pages | `.github-private`, for members: the page members see on GitHub when they are signed in, and a welcome for each member's AI helper |
 
 The organisation's base permission is **none**: a private repository is read only by owners and the teams given it.
 Names of repositories may be public; their contents are not.

@@ -48,7 +48,7 @@ You don't need to know how to program to own one, or to read what's in it.
 
 ## <img src="profile/assets/icons/gift.svg" width="24" height="24" alt=""> What you have been given
 
-A home, set up by Christopher and his helpers, at the address `MarketAthlete`. Inside are eleven folders. One of them
+A home, set up by Christopher and his helpers, at the address `MarketAthlete`. Inside are twelve folders. One of them
 is the house. None of them speaks for you: what they say about you is your own words, quoted.
 
 | | What | In plain words |
@@ -65,6 +65,7 @@ is the house. None of them speaks for you: what they say about you is your own w
 | <img src="profile/assets/icons/landmark.svg" width="16" height="16" alt=""> | 9 · [`legal`](https://github.com/MarketAthlete/legal) | **Private.** A place for paperwork, if you ever want one: nothing in it yet, and nothing in it is advice |
 | <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | 10 · [`changelog-astro`](https://github.com/MarketAthlete/changelog-astro) | **Private.** Where each change that goes live in your home is written down, in plain words |
 | <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | 11 · [`changelog-astro-public`](https://github.com/MarketAthlete/changelog-astro-public) | **Public.** That changelog as pages anyone can read: [marketathlete.github.io/changelog-astro-public](https://marketathlete.github.io/changelog-astro-public/) |
+| <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | 12 · [`.github-private`](https://github.com/MarketAthlete/.github-private) | **Private, for members.** The page members of your home see on GitHub when they are signed in, and a welcome for each member's AI helper. Visitors see the front door instead |
 | <img src="profile/assets/icons/key-round.svg" width="16" height="16" alt=""> | A spare key | once you hold your own key, Christopher stays as a second owner, so the place never depends on one person, you included |
 
 ## <img src="profile/assets/icons/flame.svg" width="24" height="24" alt=""> The house, room by room
@@ -102,7 +103,7 @@ Said plainly, because it matters before anything else does.
 | <img src="profile/assets/icons/globe.svg" width="16" height="16" alt=""> | Your site, [marketathlete.github.io](https://marketathlete.github.io/) | anyone | **Yes.** One line turns that off again: `indexable` in the site folder's `src/data/site.ts` |
 | <img src="profile/assets/icons/building-2.svg" width="16" height="16" alt=""> | This home's front page, [github.com/MarketAthlete](https://github.com/MarketAthlete) | anyone | **Yes.** It is an ordinary GitHub page |
 | <img src="profile/assets/icons/file-text.svg" width="16" height="16" alt=""> | The six public folders, including the site's own | anyone | **Yes.** That includes every word the site shows: it is written in the site folder's `src/data/`, where anyone can read it |
-| <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> | The five private folders: reading room, procedures, proposals, legal, and the changelog's workshop | Christopher today; you, once you hold a key; and whoever you add | **No.** Anyone else sees a "404" page |
+| <img src="profile/assets/icons/lock.svg" width="16" height="16" alt=""> | The six private folders: reading room, procedures, proposals, legal, the changelog's workshop, and the members' page | Christopher today; you, once you hold a key; and whoever you add | **No.** Anyone else sees a "404" page |
 
 **What was done with care, before you saw any of it:**
 
