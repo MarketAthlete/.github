@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Market Athlete on GitHub: twelve small stars arrive one by one and join into a single constellation, in vermilion on a dark ground. Erkan: futures trader, live streamer and trading coach, and someone who trains." src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/banner.svg" width="100%">
+  <img alt="Market Athlete on GitHub: a floor plan is drawn in chalk on a dark ground, twelve rooms with a door for each swinging open, three vermilion fires lit in turn, and a small cyan pilot light at the front door. Erkan: futures trader, live streamer and trading coach, and someone who trains." src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/banner.svg" width="100%">
 </p>
 
 <p align="center">
