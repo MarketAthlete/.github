@@ -133,7 +133,7 @@ goes offline, or the whole home comes down. Nothing is asked of you either way.
 ## <img src="profile/assets/icons/map.svg" width="24" height="24" alt=""> What to expect
 
 **What will happen**
-- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> No email from GitHub until you ask for one. The invitation to join `MarketAthlete`, as an owner, is sent the day you say you want the keys, and not before.
+- <img src="profile/assets/icons/mail.svg" width="16" height="16" alt=""> No email from GitHub until you ask for one. The invitation to join `MarketAthlete`, as an owner, is sent the day you say you want the keys, and not before. Its link works for seven days, and a fresh one comes any time you ask.
 - <img src="profile/assets/icons/pencil-line.svg" width="16" height="16" alt=""> Changes happen the way they do now: you tell Christopher what you want changed, and it changes.
 - <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> Each change that goes live is written in your changelog, in plain words.
 - <img src="profile/assets/icons/bot.svg" width="16" height="16" alt=""> You may see AI helpers named in the history, like Alfred and Littlebird. They do the typing; a person says yes to what they prepare.
@@ -177,8 +177,8 @@ flowchart LR
 > pool, so no two can be the same. Pick a different login for yourself. You still own the place: an owner is whoever
 > holds a key, whatever their login is called.
 
-That's all for one day. If the email has gone stale by the time you open it (GitHub lets an invitation lapse after a
-week), nothing is lost: one message to Christopher and a fresh one is on its way.
+That's all for one day. If the email has gone stale by the time you open it (GitHub's link stops working after seven
+days), nothing is lost: one message to Christopher and a fresh one is on its way.
 
 When you have an hour, [SOP-COM-001, *New to GitHub: your first hour*](https://github.com/drasticstatic/my-template/blob/main/sop-template/repo/COM/SOP-COM-001-new-to-github-your-first-hour.md)
 goes on from here, one step at a time: five words, and reading your room in a browser. Nothing in it asks you to type a
@@ -196,7 +196,7 @@ own copy.
 | <img src="profile/assets/icons/eye.svg" width="16" height="16" alt=""> | Can people see my email address? | Not once the two boxes in step 6 are ticked: GitHub then signs your changes with a stand-in address. Your login name can be seen, and so can a change you make in a public folder. Your email address, your password and your sign-in codes cannot |
 | <img src="profile/assets/icons/shapes.svg" width="16" height="16" alt=""> | Where did the words about me come from? | Your YouTube channel, your X and your Instagram, each read on 2 December 2026 and named beside what it says. Only what you typed. Nothing came from a direct message, a stream or a Discord server. |
 | <img src="profile/assets/icons/user-round.svg" width="16" height="16" alt=""> | Do I need to learn to code? | No. Most of it is pages you read. To ask for a change, send a message to Christopher. |
-| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | It is kept all the same. Nothing expires because you didn't look, and nobody will mind. |
+| <img src="profile/assets/icons/history.svg" width="16" height="16" alt=""> | What if I never open it? | It is kept all the same, and nobody will mind. An invitation's link stops working after seven days, and that is all. The home waits, and a fresh invitation is one message to Christopher away. |
 | <img src="profile/assets/icons/users.svg" width="16" height="16" alt=""> | What if the person who set this up disappears? | Your own pages don't depend on any of this. Everything public here is ordinary files that anyone can download. And the day you hold a key there are two owners, so the place no longer depends on one person. |
 | <img src="profile/assets/icons/shield-alert.svg" width="16" height="16" alt=""> | Someone is asking for my password or a code. | The answer is no, whoever they say they are. Tell Christopher. |
 
