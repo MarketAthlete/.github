@@ -124,3 +124,8 @@ contents are not.
 ---
 
 <p align="center"><sub>Set up and looked after as a gift by a friend in Erkan's community. Every quotation on this page was read on 2026-12-02 on the page it names. Market Athlete is the name Erkan publishes under; <code>MarketAthlete</code> is only this home's address on GitHub. Erkan is welcome to reshape this space at any time. Icons: Lucide (ISC).</sub></p>
+
+<p align="center">
+  <img alt="The first banner of Market Athlete on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/banner-constellation.svg" width="100%">
+</p>
+<p align="center"><sub>The first banner, kept. One star for each repository.</sub></p>
