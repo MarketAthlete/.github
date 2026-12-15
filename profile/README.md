@@ -1,6 +1,7 @@
 <p align="center">
   <img alt="Market Athlete on GitHub: a floor plan is drawn in chalk on a dark ground, twelve rooms with a door for each swinging open, three vermilion fires lit in turn, and a small cyan pilot light at the front door. Erkan: futures trader, live streamer and trading coach, and someone who trains." src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/banner.svg" width="100%">
 </p>
+<p align="center"><sub><a href="https://marketathlete.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
 
 <p align="center">
   <a href="https://marketathlete.github.io/"><img alt="Come in: the house at marketathlete.github.io" src="https://img.shields.io/badge/come_in-marketathlete.github.io-d63c1a?style=flat-square"></a>
@@ -128,4 +129,4 @@ contents are not.
 <p align="center">
   <img alt="The first banner of Market Athlete on GitHub, kept: twelve small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/MarketAthlete/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>The first banner, kept. One star for each repository.</sub></p>
+<p align="center"><sub>The first banner, kept. One star for each repository. <a href="https://marketathlete.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
