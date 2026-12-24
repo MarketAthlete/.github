@@ -2,6 +2,14 @@
 
 *A draft, set up for Erkan, who is free to change it. Not legal advice.*
 
+## In short
+
+- The names, logos and marks here are not free to reuse, even though the code and words are openly licensed.
+- You may use a name to say what something is or where it came from.
+- Do not make it look as if its owner endorses you.
+
+## Whose names these are
+
 - **Market Athlete** is the name Erkan publishes under, and it is Erkan's. Erkan's own banner writes it "MARKET
   ATHLETE™". No registration is claimed here: this page says whose the name is, and does not say it is registered
   anywhere.
