@@ -6,6 +6,8 @@
 <p align="center">
   <a href="https://marketathlete.github.io/"><img alt="Come in: the house at marketathlete.github.io" src="https://img.shields.io/badge/come_in-marketathlete.github.io-d63c1a?style=flat-square"></a>
   <a href="https://www.youtube.com/@marketathlete"><img alt="Watch live on YouTube: @marketathlete" src="https://img.shields.io/badge/watch_live-YouTube_@marketathlete-4f170b?style=flat-square"></a>
+  <a href="https://marketathlete.github.io/changelog-astro-public/"><img alt="Market Athlete AstroLog: changelog and library" src="https://img.shields.io/badge/AstroLog-changelog_%26_library-a32e14?style=flat-square"></a>
+  <a href="https://marketathlete.github.io/reading-room-public/"><img alt="Reading room, for visitors" src="https://img.shields.io/badge/reading_room-for_visitors-4f170b?style=flat-square"></a>
   <img alt="Set up as a gift on 2026-12-02" src="https://img.shields.io/badge/set_up_as_a_gift-2026--12--02-a32e14?style=flat-square">
   <img alt="Erkan decides what stays" src="https://img.shields.io/badge/Erkan-decides_what_stays-64748b?style=flat-square">
 </p>
